@@ -1,7 +1,7 @@
 # AGENTS.md
 
 ## Common Guidelines
-- Atomic commit, one change at a time.
+- Atomic commit is a must, one small-to-medium change at a time.
 
 ## Documentation Guidelines
 Keep documentation accurate to the current implementation, not an idealized or intended API.
